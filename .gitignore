@@ -1,0 +1,6 @@
+﻿# Temporary extraction scripts
+extract.ps1
+
+# OS generated files
+.DS_Store
+Thumbs.db
